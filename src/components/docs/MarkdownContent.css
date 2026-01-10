@@ -1,0 +1,145 @@
+/* Markdown Content Styles */
+.markdown-content {
+  @apply text-foreground leading-relaxed;
+}
+
+/* Headings */
+.markdown-content h1 {
+  @apply text-3xl font-bold mb-6 mt-0 text-foreground;
+}
+
+.markdown-content h2 {
+  @apply text-2xl font-bold mt-12 mb-4 pb-2 border-b border-border text-foreground;
+}
+
+.markdown-content h3 {
+  @apply text-xl font-semibold mt-8 mb-4 text-foreground;
+}
+
+.markdown-content h4 {
+  @apply text-lg font-semibold mt-6 mb-3 text-foreground;
+}
+
+/* Paragraphs */
+.markdown-content p {
+  @apply my-4 leading-7;
+}
+
+/* Links */
+.markdown-content .doc-link {
+  @apply text-primary hover:underline font-medium;
+}
+
+/* Bold & Italic */
+.markdown-content strong {
+  @apply font-semibold text-foreground;
+}
+
+.markdown-content em {
+  @apply italic;
+}
+
+/* Lists */
+.markdown-content ul {
+  @apply my-4 ml-6 space-y-2;
+}
+
+.markdown-content ul li {
+  @apply relative pl-2;
+}
+
+.markdown-content ul li::before {
+  content: "•";
+  @apply absolute -left-4 text-primary font-bold;
+}
+
+.markdown-content ol {
+  @apply my-4 ml-6 space-y-2 list-decimal;
+}
+
+.markdown-content ol li {
+  @apply pl-2;
+}
+
+/* Code blocks */
+.markdown-content .code-block-wrapper {
+  @apply my-6 rounded-lg overflow-hidden border border-border;
+}
+
+.markdown-content .code-block-header {
+  @apply bg-muted px-4 py-2 border-b border-border;
+}
+
+.markdown-content .code-language {
+  @apply text-xs font-medium text-muted-foreground uppercase tracking-wider;
+}
+
+.markdown-content .code-block {
+  @apply bg-[#1e1e1e] dark:bg-[#0d0d0d] p-4 overflow-x-auto m-0;
+}
+
+.markdown-content .code-block code {
+  @apply text-sm font-mono text-gray-100 leading-relaxed;
+}
+
+/* Inline code */
+.markdown-content .inline-code {
+  @apply bg-muted text-primary px-1.5 py-0.5 rounded text-sm font-mono;
+}
+
+/* Tables */
+.markdown-content .table-wrapper {
+  @apply my-6 overflow-x-auto;
+}
+
+.markdown-content table {
+  @apply w-full border-collapse text-sm;
+}
+
+.markdown-content th {
+  @apply bg-muted px-4 py-3 text-left font-semibold text-foreground border border-border;
+}
+
+.markdown-content td {
+  @apply px-4 py-3 border border-border;
+}
+
+.markdown-content tr:hover td {
+  @apply bg-accent/50;
+}
+
+/* Blockquotes */
+.markdown-content blockquote {
+  @apply border-l-4 border-primary bg-muted/50 pl-4 py-3 my-6 italic text-muted-foreground;
+}
+
+/* Horizontal rules */
+.markdown-content hr.divider {
+  @apply my-8 border-border;
+}
+
+.markdown-content hr.divider.thick {
+  @apply border-t-2;
+}
+
+/* Images */
+.markdown-content img {
+  @apply rounded-lg border border-border my-6 max-w-full;
+}
+
+.markdown-content .doc-image {
+  @apply my-8;
+}
+
+.markdown-content .doc-image img {
+  @apply rounded-xl border border-border shadow-lg max-w-full h-auto;
+}
+
+.markdown-content .doc-image figcaption {
+  @apply text-center text-sm text-muted-foreground mt-3 italic;
+}
+
+/* ASCII art / diagrams */
+.markdown-content pre:not(.code-block) {
+  @apply bg-muted p-4 rounded-lg overflow-x-auto my-6 text-sm font-mono;
+}

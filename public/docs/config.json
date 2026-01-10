@@ -1,0 +1,26 @@
+{
+  "categories": [
+    {
+      "id": "company-panel",
+      "title": "Company Panel",
+      "description": "Fleet management and operations documentation",
+      "icon": "Building2",
+      "basePath": "/docs/company-panel",
+      "version": "3.0.0",
+      "sections": [
+        {
+          "title": "Getting Started",
+          "items": [
+            { "title": "Introduction", "path": "introduction" }
+          ]
+        },
+        {
+          "title": "Updates",
+          "items": [
+            { "title": "Latest Updates - Jan 2026", "path": "latest-updates", "status": "live" }
+          ]
+        }
+      ]
+    }
+  ]
+}

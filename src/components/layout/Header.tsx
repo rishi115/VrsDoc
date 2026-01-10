@@ -13,6 +13,7 @@ const Header = () => {
   const navLinks = [
     { label: 'Home', path: '/' },
     { label: 'Getting Started', path: '/getting-started' },
+    { label: 'Docs', path: '/docs' },
     { label: 'Releases', path: '/releases' },
     { label: 'FAQs', path: '/faqs' },
   ];
@@ -24,10 +25,7 @@ const Header = () => {
     <header className="sticky top-0 z-50 w-full border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 items-center justify-between">
         <Link to="/" className="flex items-center gap-2">
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary">
-            <span className="text-sm font-bold text-primary-foreground">VRS</span>
-          </div>
-          <span className="text-lg font-semibold text-foreground">Translink</span>
+          <img src="/logo.png" alt="VRS Translink" className="h-10 w-auto" />
         </Link>
 
         {/* Desktop Navigation */}

@@ -9,6 +9,8 @@ import PanelPage from "./pages/PanelPage";
 import FeaturePage from "./pages/FeaturePage";
 import ReleasesPage from "./pages/ReleasesPage";
 import FAQsPage from "./pages/FAQsPage";
+import DocsHomePage from "./pages/DocsHomePage";
+import DocsViewPage from "./pages/DocsViewPage";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -26,6 +28,12 @@ const App = () => (
           <Route path="/panels/:panelId/features/:featureId" element={<FeaturePage />} />
           <Route path="/releases" element={<ReleasesPage />} />
           <Route path="/faqs" element={<FAQsPage />} />
+          
+          {/* Documentation Routes */}
+          <Route path="/docs" element={<DocsHomePage />} />
+          <Route path="/docs/:categoryId" element={<DocsViewPage />} />
+          <Route path="/docs/:categoryId/*" element={<DocsViewPage />} />
+          
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

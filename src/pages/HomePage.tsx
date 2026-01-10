@@ -47,7 +47,7 @@ const HomePage = () => {
             </h1>
             
             <p className="mb-8 text-lg text-muted-foreground md:text-xl">
-              Complete guide to features, workflows, and releases for your transportation management platform.
+              Streamline your company's commute with our reliable employee transportation solutions. Complete guide to features, workflows, and releases.
             </p>
 
             <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">

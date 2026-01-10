@@ -7,13 +7,10 @@ const Footer = () => {
         <div className="grid gap-8 md:grid-cols-4">
           <div>
             <Link to="/" className="flex items-center gap-2">
-              <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary">
-                <span className="text-sm font-bold text-primary-foreground">VRS</span>
-              </div>
-              <span className="text-lg font-semibold text-foreground">Translink</span>
+              <img src="/logo.png" alt="VRS Translink" className="h-12 w-auto" />
             </Link>
             <p className="mt-4 text-sm text-muted-foreground">
-              Complete transportation management solution for modern enterprises.
+              Reliable Rides, Every Time. Top Employee Transportation Services in India.
             </p>
           </div>
 
@@ -58,10 +55,13 @@ const Footer = () => {
             <h4 className="mb-4 text-sm font-semibold text-foreground">Contact</h4>
             <ul className="space-y-2">
               <li className="text-sm text-muted-foreground">
-                support@vrstranslink.com
+                contact-vrs@gmail.com
               </li>
               <li className="text-sm text-muted-foreground">
-                +1 (555) 123-4567
+                +91 9763123345
+              </li>
+              <li className="text-sm text-muted-foreground">
+                Thite Nagar, Kharadi, Pune - 411014
               </li>
             </ul>
           </div>

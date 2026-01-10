@@ -15,16 +15,16 @@
     --popover: 0 0% 100%;
     --popover-foreground: 215 25% 15%;
 
-    --primary: 210 60% 25%;
+    --primary: 84 56% 51%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 20% 96%;
-    --secondary-foreground: 210 60% 25%;
+    --secondary: 84 20% 96%;
+    --secondary-foreground: 84 56% 30%;
 
     --muted: 210 20% 96%;
     --muted-foreground: 215 15% 45%;
 
-    --accent: 168 76% 32%;
+    --accent: 84 56% 40%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84% 60%;
@@ -32,13 +32,13 @@
 
     --border: 214 20% 90%;
     --input: 214 20% 90%;
-    --ring: 210 60% 25%;
+    --ring: 84 56% 51%;
 
     --radius: 0.75rem;
 
     /* Custom tokens for VRS Translink */
-    --hero-gradient-start: 210 60% 25%;
-    --hero-gradient-end: 200 70% 35%;
+    --hero-gradient-start: 84 56% 51%;
+    --hero-gradient-end: 84 56% 40%;
     --surface-elevated: 210 20% 98%;
     --surface-subtle: 210 15% 97%;
     
@@ -48,7 +48,7 @@
     --status-coming: 215 15% 55%;
 
     /* Panel colors */
-    --panel-company: 210 60% 25%;
+    --panel-company: 84 56% 51%;
     --panel-driver: 168 76% 32%;
     --panel-employee: 262 52% 47%;
     --panel-vendor: 25 95% 53%;
@@ -57,10 +57,10 @@
     --sidebar-foreground: 215 25% 15%;
     --sidebar-primary: 210 60% 25%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 210 20% 94%;
+    --sidebar-accent: 84 20% 94%;
     --sidebar-accent-foreground: 215 25% 15%;
     --sidebar-border: 214 20% 90%;
-    --sidebar-ring: 210 60% 25%;
+    --sidebar-ring: 84 56% 51%;
   }
 
   .dark {
@@ -73,7 +73,7 @@
     --popover: 220 20% 13%;
     --popover-foreground: 210 20% 95%;
 
-    --primary: 200 70% 50%;
+    --primary: 84 56% 51%;
     --primary-foreground: 220 20% 10%;
 
     --secondary: 220 15% 20%;
@@ -82,7 +82,7 @@
     --muted: 220 15% 20%;
     --muted-foreground: 215 15% 60%;
 
-    --accent: 168 76% 42%;
+    --accent: 84 56% 42%;
     --accent-foreground: 220 20% 10%;
 
     --destructive: 0 62% 50%;
@@ -90,19 +90,19 @@
 
     --border: 220 15% 20%;
     --input: 220 15% 20%;
-    --ring: 200 70% 50%;
+    --ring: 84 56% 51%;
 
     --surface-elevated: 220 15% 15%;
     --surface-subtle: 220 15% 12%;
 
     --sidebar-background: 220 20% 12%;
     --sidebar-foreground: 210 20% 95%;
-    --sidebar-primary: 200 70% 50%;
+    --sidebar-primary: 84 56% 51%;
     --sidebar-primary-foreground: 220 20% 10%;
     --sidebar-accent: 220 15% 18%;
     --sidebar-accent-foreground: 210 20% 95%;
     --sidebar-border: 220 15% 20%;
-    --sidebar-ring: 200 70% 50%;
+    --sidebar-ring: 84 56% 51%;
   }
 }
 

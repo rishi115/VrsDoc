@@ -1,101 +1,120 @@
-# Quick Start Guide
+# VRS Translink Company Panel – User Guide
 
-Get your Company Panel set up in just 5 minutes with this step-by-step guide.
+This document explains how to access and use the **VRS Translink Company Panel**. It is intended for company administrators who manage offices, shifts, and employees.
 
-## Prerequisites
+---
 
-Before you begin, make sure you have:
+## 1. Accessing the Company Panel
 
-- A valid VRS Translink account with Company Panel access
-- Admin privileges for your organization
-- At least one vehicle ready to register
+1. Visit the following URL in your browser:
 
-## Step 1: Access the Dashboard
+   **[https://www.vrstranslink.com/company](https://www.vrstranslink.com/company)**
 
-Navigate to your Company Panel dashboard:
+2. Use your company credentials to log in.
 
-```
-https://app.vrstranslink.com/company
-```
+---
 
-Log in with your credentials. If you're a new user, you'll be guided through the initial setup wizard.
+## 2. Dashboard Overview
 
-## Step 2: Configure Organization Settings
+After logging in successfully, you will land on the **Dashboard**.
 
-1. Click on **Settings** in the sidebar
-2. Fill in your organization details:
-   - Company name
-   - Business address
-   - Contact information
-   - Time zone
-3. Upload your company logo
-4. Click **Save Changes**
+The dashboard provides a high-level overview of your company operations and allows you to:
 
-## Step 3: Add Your First Vehicle
+* Switch between **office shifts** to view shift-specific data
+* Monitor **ongoing trips**
+* View **trip analytics** and **vendor analytics**
+* Track **employee count** and **guard count**
+* Analyze **vendor distribution**
+* Review **vehicle utilization**
 
-Navigate to **Fleet → Vehicles → Add Vehicle**:
+This dashboard is designed to give you real-time insights into daily transportation activities.
 
-```json
-{
-  "registrationNumber": "MH01AB1234",
-  "vehicleType": "sedan",
-  "model": "Toyota Camry",
-  "year": 2024,
-  "capacity": 4,
-  "fuelType": "petrol"
-}
-```
+---
 
-### Required Information
+## 3. Navigation Panel
 
-| Field | Description | Required |
-|-------|-------------|----------|
-| Registration Number | Vehicle license plate | Yes |
-| Vehicle Type | sedan, suv, van, bus | Yes |
-| Model | Make and model | Yes |
-| Capacity | Passenger capacity | Yes |
-| Fuel Type | petrol, diesel, electric, hybrid | Yes |
+On the **left side** of the screen, you will find the **Navigation Panel**.
 
-## Step 4: Add Drivers
+This panel allows you to move between different sections of the platform, such as:
 
-1. Go to **Drivers → Add Driver**
-2. Enter driver details (name, phone, license)
-3. Assign a vehicle to the driver
-4. Send invitation email to the driver
+* Dashboard
+* Settings
+* Employees
+* Trips
+* Vendors
+* Reports (if enabled)
 
-## Step 5: Create Your First Trip
+---
 
-```javascript
-// Example: Creating a trip via dashboard
-Trip Details:
-- Pickup: "Office HQ, Mumbai"
-- Drop: "Airport Terminal 2"
-- Date: "2026-01-15"
-- Time: "09:00 AM"
-- Vehicle: "MH01AB1234"
-- Driver: "John Doe"
-```
+## 4. Initial Setup
 
-## What's Next?
+Before starting daily operations, complete the following setup steps in order.
 
-Now that you're set up, explore these features:
+---
 
-- [Fleet Tracking](./fleet-management) - Monitor vehicles in real-time
-- [Trip Scheduling](./trip-planning) - Plan and optimize routes
-- [Analytics](./analytics) - Track performance metrics
-- [Billing](./billing) - Set up automated invoicing
+### 4.1 Office Creation
 
-## Video Tutorial
+To create your first office:
 
-Watch our 5-minute setup tutorial: [Getting Started with VRS Translink](https://youtube.com/watch?v=example)
+1. Go to **Settings** from the navigation panel.
+2. Select **Office Management** (or equivalent option).
+3. Click on **Add Office**.
+4. Fill in the required details:
 
-## Common Issues
+   * **Office Name**
+   * **Address**
+   * **Supervisor** (optional, since no employees may exist yet)
+5. Save the office.
 
-### Can't add a vehicle?
-Make sure you have admin privileges and all required fields are filled.
+Your office will now be available for shift and employee mapping.
 
-### Driver not receiving invitation?
-Check the email address and spam folder. You can resend from **Drivers → Pending Invitations**.
+---
 
-### GPS not updating?
-Ensure the tracking device is properly installed and has network connectivity.
+### 4.2 Shift Creation
+
+To create shifts for your office:
+
+1. Go to **Settings**.
+2. Navigate to **Shift Management**.
+3. Click on the **Add Shift** button.
+4. Select the following:
+
+   * **Login Time**
+   * **Logout Time**
+5. Click **OK** to save the shift.
+
+You can create multiple shifts as per your operational requirements.
+
+---
+
+### 4.3 Employee Creation
+
+#### Register a Single Employee
+
+1. Go to the **Employee** tab from the navigation panel.
+2. Click on **Register New Employee**.
+3. Fill in the employee details in the form.
+4. Make sure to **select the appropriate office**.
+5. Submit the form to create the employee.
+
+---
+
+#### Bulk Employee Upload
+
+To add multiple employees at once:
+
+1. Go to the **Employee** tab.
+2. Click on **Add Bulk**.
+3. Download the provided **Excel template**.
+4. Fill in the Excel sheet with accurate details for each employee.
+5. Upload the completed Excel file back on the **Add Bulk** page.
+6. Submit the file.
+
+After submission:
+
+* You will see a summary of **successful entries**.
+* Any **failed entries** will be listed along with the **reason for failure**, allowing you to correct and re-upload if needed.
+
+---
+
+*More sections such as trip management, vendor onboarding, and reports can be added in the next steps.*
